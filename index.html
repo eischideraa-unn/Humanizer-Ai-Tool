@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@2.0.9/css/boxicons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <title>Document</title>
+</head>
+<body>
+  <h2 class="sr-only">
+  AI Text Humanizer — paste text to remove AI writing patterns and get a natural
+  rewrite
+</h2>
+
+<div class="hum-root">
+  <div class="hum-header">
+    <h1 class="hum-title">Humanizer</h1>
+    <p class="hum-sub">
+      Paste AI-generated text on the left. Get a human rewrite on the right.
+    </p>
+  </div>
+
+  <div class="hum-panels">
+    <div class="hum-panel">
+      <p class="hum-label">YOUR TEXT</p>
+      <textarea
+        id="inputText"
+        placeholder="Paste any text here — blog post, email draft, essay, caption, anything..."
+      ></textarea>
+    </div>
+    <div class="hum-panel">
+      <p class="hum-label">FINAL REWRITE</p>
+      <textarea
+        id="outputText"
+        readonly
+        placeholder="Your humanized text will appear here..."
+      ></textarea>
+    </div>
+  </div>
+
+  <div class="hum-controls">
+    <button class="hum-btn-primary" id="runBtn" onclick="runHumanizer()">
+      <div class="spinner" id="spin"></div>
+      <i class="ti ti-wand" aria-hidden="true"></i>
+      <span id="btnLabel">Humanize</span>
+    </button>
+    <span class="hum-char" id="charCount">0 characters</span>
+  </div>
+
+  <div class="hum-results" id="resultsArea">
+    <div class="hum-empty" id="emptyState">
+      <i
+        class="ti ti-pencil"
+        style="font-size: 28px; display: block; margin-bottom: 8px"
+        aria-hidden="true"
+      ></i>
+      The full analysis — draft, audit, and final — will appear here
+    </div>
+  </div>
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>
+
+
+
+
+
+
